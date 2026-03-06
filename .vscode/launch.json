@@ -2,43 +2,17 @@
    "version": "0.2.0",
    "configurations": [
     {
-      "name": "Python: MCP Client (CLI)",
-      "type": "debugpy",
-       "request": "launch",
-       "module": "mcp_client_py.cli",
-       "justMyCode": true,
-       "envFile": "${workspaceFolder}/.env",
-       "console": "integratedTerminal",
-       "env": {
-        "MCP_LOG_LEVEL": "INFO"
-       },
-     },
-     {
-      "name": "Python: MCP Client (CLI) Local",
-      "type": "debugpy",
-       "request": "launch",
-       "module": "mcp_client_py.cli",
-       "justMyCode": true,
-       "envFile": "${workspaceFolder}/.env",
-       "console": "integratedTerminal",
-       "env": {
-        "MCP_LOG_LEVEL": "INFO",
-        "MCP_SERVER_URL": "http://localhost:8000/mcp"
-       },
-     },
-     {
-      "name": "Python: MCP Client (CLI) Kangaroobat",
-      "type": "debugpy",
-       "request": "launch",
-       "module": "mcp_client_py.cli",
-       "justMyCode": true,
-       "envFile": "${workspaceFolder}/.env",
-       "console": "integratedTerminal",
-       "env": {
-        "MCP_LOG_LEVEL": "INFO",
-        "MCP_SERVER_URL": "https://api.kangaroobat.net/mcp/v1/mcp"
-       },
-     },
+     "name": "Python: MCP Client (CLI) Remote",
+     "type": "debugpy",
+      "request": "launch",
+      "module": "mcp_client_py.cli",
+      "justMyCode": true,
+      "envFile": "${workspaceFolder}/.env",
+      "console": "integratedTerminal",
+      "env": {
+       "MCP_LOG_LEVEL": "INFO"
+      },
+    },
      {
       "name": "Python: MCP Client Server (uvicorn)",
       "type": "debugpy",

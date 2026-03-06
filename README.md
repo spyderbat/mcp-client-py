@@ -18,29 +18,30 @@
  ## Install
 
  ```bash
- pip install -e .
+uv sync
  ```
 
- ## Run CLI
+## Run CLI
 
- ```bash
- mcp-client-cli
- ```
+**Recommended (VS Code / Cursor launch config):**
 
- - Type queries; `quit` to exit
- - Use `./<prompt_name>` to add a prompt to context
+- Open this workspace in VS Code or Cursor.
+- Make sure you have a `.env` file with the required variables.
+- Open the Run/Debug panel and choose one of:
+  - `Python: MCP Client (CLI)`
+  - `Python: MCP Client (CLI) Local`
+  - `Python: MCP Client (CLI) Remote`
+- Start debugging.
 
- ## Run Server (uvicorn)
+Once running:
 
- ```bash
- mcp-client-server
- # or
- uvicorn mcp_client_py.server:app --host 0.0.0.0 --port 8000
- ```
+- Type queries; `quit` to exit.
 
- ### Endpoints
+## Run Server (uvicorn)
 
- - `GET /health` → `{ "status": "ok" }`
- - `POST /chat` with body `{ "query": "..." }`
+**Recommended (VS Code / Cursor launch config):**
 
-
+- Open this workspace in VS Code or Cursor.
+- Make sure you have a `.env` file with the required variables.
+- Open the Run/Debug panel and choose `Python: MCP Client Server (uvicorn)`.
+- Start debugging.
