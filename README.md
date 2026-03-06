@@ -5,6 +5,8 @@
  - CLI chat loop that connects to an MCP server and uses OpenAI tool-calling
  - FastAPI server with `/health` and `/chat` endpoints, runnable via uvicorn
 
+ [Demo walkthrough](https://www.loom.com/share/2aff2b687c2a4e39b3b1b8af3b3ed3c4)
+
  ## Requirements
 
  - Python 3.10+
